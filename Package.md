@@ -8,7 +8,7 @@
 
 2. Load personal package _Rjkb_
 
-    `install_github('netterie', 'Rjkb')
+    `install_github('netterie', 'Rjkb')`
 
 3. Create package1.0/HIVBackCalc/R/interim.R, a file that will house in-development functions. 
 
