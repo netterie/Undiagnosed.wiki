@@ -6,9 +6,10 @@
 
     `git checkout -b newbranchname`
 
-2. Load personal package _Rjkb_
+2. Load personal package _Rjkb_ (install it first if necessary)
 
-    `install_github('netterie', 'Rjkb')`
+    `install_github('netterie/Rjkb')
+    `library(Rjkb)`
 
 3. Create package1.0/HIVBackCalc/R/interim.R, a file that will house in-development functions. 
 
@@ -26,17 +27,17 @@ _Note that the template sections and sub-sections are really valuable - thinking
 
 1. For each new/changed function: create documentation in roxygen2 format, and comment out the assignInNameSpace lines
 
-2. In the package folder directory, update documentation. Requires roxygen2 package be installed.
+2. In the package folder directory, update documentation. This includes adding the export tag _(#' @export)_ for functions to export. Requires roxygen2 package be installed.
 
     `devtools::document()`
 
 X. Increment sub-version number in the DESCRIPTION file
 
-3. In package1.0, push changes to remote GH repo
-
 4. In folder containing the DESCRIPTION file, i.e. package1.0/HIVBackCalc, build package (I think this used to be the parent folder, but maybe devtools has changed)
 
     `devtools::build()`
+
+3. In package1.0, push changes to remote GH repo
 
 5. Install package from GitHub, the new branch
 
