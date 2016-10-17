@@ -18,7 +18,7 @@
 
 5. Create script for new/edited function. Use X as the template. Note that setup_hivbackcalc() will source interim.R after the package is loaded in order to reflect the new/edited functions, rather than the ones embedded in the current package branch.
 
-_Note that the template sections and sub-sections are really valuable - thinking in terms of unit tests and vignettes should help guide the workflow to be logical, clean, focused.
+_Note that the template sections and sub-sections are really valuable - thinking in terms of unit tests and vignettes should help guide the workflow to be logical, clean, focused._
 
 6. Work on the code within the framework of unit tests
 
@@ -26,13 +26,13 @@ _Note that the template sections and sub-sections are really valuable - thinking
 
 1. For each new/changed function: create documentation in roxygen2 format, and comment out the assignInNameSpace lines
 
-2. In folder containing HIVBackCalc, i.e. package1.0, update documentation. Requires roxygen2 package be installed.
+2. In the package folder directory, update documentation. Requires roxygen2 package be installed.
 
     `devtools::document()`
 
 X. Increment sub-version number in the DESCRIPTION file
 
-3. In package1.0, ush changes to remote GH repo
+3. In package1.0, push changes to remote GH repo
 
 4. In folder containing the DESCRIPTION file, i.e. package1.0/HIVBackCalc, build package (I think this used to be the parent folder, but maybe devtools has changed)
 
