@@ -6,7 +6,7 @@
 
 2. Start a new report in that folder based off of templates/undxAnalysis.Rmd). Use the convention "undxWA20XX.Rmd"
 
-## Data Formatting
+## Format the data
 
 1. Decrypt data and save as .csv in the Undiagnosed/data folder (local to machine, not on Git)
 
@@ -14,7 +14,7 @@
 
 3. Step through the code in wa/code/formatWA.R and update comments in formatWA20XX.Rmd if necessary (use editR real-time previewer!)
 
-## Analysis
+## Run the analysis
 
 1. Run the undxWA20XX.Rmd report with the flag runEstimation = FALSE, and look at the descriptives
 
