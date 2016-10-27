@@ -11,21 +11,19 @@
     `install_github('netterie/Rjkb')
     `library(Rjkb)`
 
-3. Create package1.0/HIVBackCalc/R/interim.R, a file that will house in-development functions. 
+3. Edit/add new functions in the appropriate package R files.
 
-4. Copy in functions to edit, or write new ones. Include the assignInNameSpace line after each function, where _fxn_ indicates the function name
+4. Test them using unit tests in tests/testthat (see [testthat](http://r-pkgs.had.co.nz/tests.html)).
 
-    `assignInNamespace('fxn', fxn, ns='HIVBackCalc')`
+Create package1.0/HIVBackCalc/R/interim.R, a file that will house in-development functions. 
 
-5. Create script for new/edited function. Use X as the template. Note that setup_hivbackcalc() will source interim.R after the package is loaded in order to reflect the new/edited functions, rather than the ones embedded in the current package branch.
+5. For major developments, write a report discussing features of the new code
 
-_Note that the template sections and sub-sections are really valuable - thinking in terms of unit tests and vignettes should help guide the workflow to be logical, clean, focused._
-
-6. Work on the code within the framework of unit tests
+6. Log progress (and link to any reports) on the relevant [Issue (package GH page)](https://github.com/hivbackcalc/package1.0/issues)
 
 ## For POLISHING (ready to stabilize the dev work)
 
-1. For each new/changed function: create documentation in roxygen2 format, and comment out the assignInNameSpace lines
+1. For each new/changed function: create documentation in roxygen2 format
 
 2. In the package folder directory, update documentation. This includes adding the export tag _(#' @export)_ for functions to export. Requires roxygen2 package be installed.
 
