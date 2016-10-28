@@ -8,12 +8,14 @@
 
 2. If using WA data, load personal package _Rjkb_ (install it first if necessary)
 
-    `install_github('netterie/Rjkb')
+    `install_github('netterie/Rjkb')`
     `library(Rjkb)`
 
 3. Edit/add new functions in the appropriate package R files. Use devtools::load_all() to load the updates (call from the directory containing the HIVBackCalc folder)
 
 4. Test them using unit tests in tests/testthat (see [testthat](http://r-pkgs.had.co.nz/tests.html)) 
+
+     * NOTE: If more embedded data would be useful, don't skimp! Use [the use_data_raw() function](http://r-pkgs.had.co.nz/data.html) to support creating and embedding the dataset
 
 5. For major developments, write a report discussing/demonstrating features of the new code
 
@@ -27,7 +29,7 @@
 
     `devtools::document()`
 
-_Note: I think I've been exporting all functions automatically, so most functions don't have an export tag. Could change this in the NAMESPACE file if we come to a point where we do NOT want to export all functions_
+    * Note: I think I've been exporting all functions automatically, so most functions don't have an export tag. Could change this in the NAMESPACE file if we come to a point where we do NOT want to export all functions
 
 3. Increment sub-version number in the DESCRIPTION file?
 
@@ -53,6 +55,5 @@ _Note: I think I've been exporting all functions automatically, so most function
     `git merge newbranchname` 
     `git branch -d newbranchname`
 
-13. Close the relevant Issues
+13. Close the relevant [Issues](https://github.com/netterie/Undiagnosed/issues)
 
-# Log/finished
