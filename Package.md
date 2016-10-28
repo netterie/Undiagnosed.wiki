@@ -6,30 +6,30 @@
 
     `git checkout -b newbranchname`
 
-2. Load personal package _Rjkb_ (install it first if necessary)
+2. If using WA data, load personal package _Rjkb_ (install it first if necessary)
 
     `install_github('netterie/Rjkb')
     `library(Rjkb)`
 
-3. Edit/add new functions in the appropriate package R files.
+3. Edit/add new functions in the appropriate package R files. Use devtools::load_all() to load the updates (call from the directory containing the HIVBackCalc folder)
 
-4. Test them using unit tests in tests/testthat (see [testthat](http://r-pkgs.had.co.nz/tests.html)).
+4. Test them using unit tests in tests/testthat (see [testthat](http://r-pkgs.had.co.nz/tests.html)) 
 
-Create package1.0/HIVBackCalc/R/interim.R, a file that will house in-development functions. 
-
-5. For major developments, write a report discussing features of the new code
+5. For major developments, write a report discussing/demonstrating features of the new code
 
 6. Log progress (and link to any reports) on the relevant [Issue (package GH page)](https://github.com/hivbackcalc/package1.0/issues)
 
 ## For POLISHING (ready to stabilize the dev work)
 
-1. For each new/changed function: create documentation in roxygen2 format
+1. For each new/changed function: finish documentation in roxygen2 format, especially examples using KCsim data
 
 2. In the package folder directory, update documentation. This includes adding the export tag _(#' @export)_ for functions to export. Requires roxygen2 package be installed.
 
     `devtools::document()`
 
-X. Increment sub-version number in the DESCRIPTION file
+_Note: I think I've been exporting all functions automatically, so most functions don't have an export tag. Could change this in the NAMESPACE file if we come to a point where we do NOT want to export all functions_
+
+3. Increment sub-version number in the DESCRIPTION file?
 
 4. In folder containing the DESCRIPTION file, i.e. package1.0/HIVBackCalc, build package (I think this used to be the parent folder, but maybe devtools has changed)
 
@@ -41,19 +41,9 @@ X. Increment sub-version number in the DESCRIPTION file
 
     `devtools::install_github('hivbackcalc/package1.0/HIVBackCalc', build_vignettes=TRUE, ref='newbranchname')`
 		
-6. Re-run files/code with setup_hivbackcalc() using the updated package only, with no reference to interim.R. 
+6. Check each of the new/edited help pages
 
-X. Check each of the new/edited help pages
-
-7. If need be, troubleshoot using the development workflow
-
-8. Once things look good, copy functions from interim.R to their appropriate files in package1.0/HIVBackCalc/R. Leave out the assignInNameSpace line
-
-9. Archive interim.R in the Undiagnosed repo "HIVBackCalc" folder with the date appended to the name, e.g. _interim_2016-10-05.R_. Add and commit to the Undiagnosed repo.
-
-10. Delete interim.R from package1.0/HIVBackCalc/R 
-
-`git rm interim.R`
+7. Test functions using the examples in the help file or, for more complicated work, the report 
 
 11. Push the polished branch to GitHub
 
@@ -63,6 +53,6 @@ X. Check each of the new/edited help pages
     `git merge newbranchname` 
     `git branch -d newbranchname`
 
-# To Do
+13. Close the relevant Issues
 
 # Log/finished
