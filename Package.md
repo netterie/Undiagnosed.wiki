@@ -13,7 +13,11 @@
 
 3. Edit/add new functions in the appropriate package R files. Use devtools::load_all() to load the updates (call from the directory containing the HIVBackCalc folder)
 
+    `load_all()`
+
 4. Test them using unit tests in tests/testthat (see [testthat](http://r-pkgs.had.co.nz/tests.html)) 
+
+    `test()`
 
      * NOTE: If more embedded data would be useful, don't skimp! Use [the use_data_raw() function](http://r-pkgs.had.co.nz/data.html) to support creating and embedding the dataset
 
