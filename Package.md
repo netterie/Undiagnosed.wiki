@@ -35,29 +35,29 @@
 
     * Note: I think I've been exporting all functions automatically, so most functions don't have an export tag. Could change this in the NAMESPACE file if we come to a point where we do NOT want to export all functions
 
-3. Increment sub-version number in the DESCRIPTION file?
+3. Check each of the new/edited help pages
 
-4. In folder containing the DESCRIPTION file, i.e. package1.0/HIVBackCalc, build package (I think this used to be the parent folder, but maybe devtools has changed)
+4. Increment sub-version number in the DESCRIPTION file?
+
+5. In folder containing the DESCRIPTION file, i.e. package1.0/HIVBackCalc, build package (I think this used to be the parent folder, but maybe devtools has changed)
 
     `devtools::build()`
 
-3. In package1.0, push changes to remote GH repo
+6. In package1.0, push changes to remote GH repo
 
-5. Install package from GitHub, the new branch
+7. Install package from GitHub, the new branch
 
     `devtools::install_github('hivbackcalc/package1.0/HIVBackCalc', build_vignettes=TRUE, ref='newbranchname')`
 		
-6. Check each of the new/edited help pages
+8. Test functions using the examples in the help file or, for more complicated work, the report 
 
-7. Test functions using the examples in the help file or, for more complicated work, the report 
+9. Push the polished branch to GitHub
 
-11. Push the polished branch to GitHub
-
-12. If changes should be integrated into the main package, merge. In package1.0, 
+10. If changes should be integrated into the main package, merge. In package1.0, 
 
     `git checkout master` 
     `git merge newbranchname` 
     `git branch -d newbranchname`
 
-13. Close the relevant [Issues](https://github.com/netterie/Undiagnosed/issues)
+11. Close the relevant [Issues](https://github.com/netterie/Undiagnosed/issues)
 
