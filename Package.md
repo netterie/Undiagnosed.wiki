@@ -43,7 +43,9 @@
 
     `devtools::build()`
 
-6. In package1.0, push changes to remote GH repo
+6. In package1.0, push changes to remote GH repo (before this, git push only commits to a local branch. Could move this step up to create and commit to the remote branch earlier)
+
+    `git push -u origin <branch>`
 
 7. Install package from GitHub, the new branch
 
