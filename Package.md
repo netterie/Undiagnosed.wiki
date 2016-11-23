@@ -58,8 +58,16 @@
 10. If changes should be integrated into the main package, merge. In package1.0, 
 
     `git checkout master` 
+
     `git merge newbranchname` 
+
+11. Test that the master branch replicates the work/report just like the new branch
+
+12. Close the relevant [Issues](https://github.com/netterie/Undiagnosed/issues)
+
+13. Delete the branch?
+
     `git branch -d newbranchname`
 
-11. Close the relevant [Issues](https://github.com/netterie/Undiagnosed/issues)
+
 
