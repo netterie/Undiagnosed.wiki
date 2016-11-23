@@ -61,6 +61,8 @@
     `git checkout master` 
 
     `git merge newbranchname` 
+ 
+    `git push`
 
 11. Test that the master branch replicates the work/report just like the new branch
 
