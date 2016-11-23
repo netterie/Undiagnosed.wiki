@@ -1,6 +1,8 @@
-# START HERE: Update and test this workflow out the next time I work on the app. Right now, this is just copied over from OneNote
+# START HERE
+Update and test this workflow out the next time I work on the app. Right now, this is just copied over from OneNote
 
-# Workflow for app (integrate package-updating into here)
+# Workflow for app 
+(Integrate package-updating into here)
 
 ## LATEST BRANCH: ?
 
