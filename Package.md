@@ -9,6 +9,7 @@
 2. If using WA data, load personal package _Rjkb_ (install it first if necessary)
 
     `install_github('netterie/Rjkb')`
+
     `library(Rjkb)`
 
 3. Edit/add new functions in the appropriate package R files. Use devtools::load_all() to load the updates (call from the directory containing the HIVBackCalc folder)
