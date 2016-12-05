@@ -72,5 +72,10 @@
 
     `git branch -d newbranchname`
 
+## For WRAPPING UP and ensuring future REPRODUCIBILITY 
 
+1. Build binaries for Unix AND Windows (insert workflow here)
 
+2. Upload to Zenodo or similar site and get DOI? Or just create a branch and store it there
+
+3. Create a branch with a script that shows how to run the analysis using a call to MRAN or packrat to get the package dependencies as they were on the day the script worked, and then a call to the zipped package to load that one (insert clearer workflow here)
